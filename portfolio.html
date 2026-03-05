@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Jeremy Sagal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="portfolio.css">
+    
+    <style>
+        body {
+            background-image: url("https://i.pinimg.com/736x/06/a6/f6/06a6f61307544de9615e17fd6b4b90c5.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 0;
+            background-attachment: fixed;
+        }
+        
+        /* Ensures content doesn't hide behind the sticky navbar */
+        .content-wrapper {
+            padding-top: 20px;
+        }
+
+        /* Smoothing the transition between your custom style and Bootstrap */
+        .navbar {
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Portfolio Designs</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto d-flex align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="aboutme.html">About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="portfolio.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="nav-link text-white" href="https://github.com/Jeremiah306/jeremiah" target="_blank">
+                            <i class="fa-brands fa-github fa-lg"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="content-wrapper">
+        <div class="Header">
+            <header>    
+               <h1> Hello! I'm Jeremy Sagal </h1>
+               <h2> IT Student and Future FullStack Web Developer</h2>
+            </header>
+        </div>
+
+        <div class="aboutme">
+            <h1>About Me</h1>
+            <h2>I am an IT student passionate about building complete web applications from start to finish. I love creating beautiful user interfaces and writing clean code that powers them, which is why I'm pursuing full-stack web development.</h2>
+        </div>
+        
+        <div>
+            <h1 class="skills">My Skills</h1>
+        </div>
+        <div class="cardsz">
+            <div class="card">
+                <i class="fa-brands fa-html5"></i>
+                <h2>HTML</h2>
+            </div>
+            <div class="card">
+                <i class="fa-brands fa-css3-alt"></i>
+                <h2>CSS</h2>
+            </div>
+            <div class="card">
+                <i class="fa-brands fa-java"></i>
+                <h2>Java</h2>
+            </div>
+        </div>
+
+        <div class="projects-container">
+            <div class="project-card">
+                <div class="project-icon"><i class="fa-solid fa-globe"></i></div>
+                <h3>About Me Webpage</h3>
+                <p>Created a responsive personal webpage showcasing my skills and experience.</p>
+            </div>
+            </div>
+
+        <div class="contact-section">
+            <h1>Get In Touch</h1>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>sagaljeremy701@gmail.com</p>
+                </div>
+                </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2026 Jeremy Sagal. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
